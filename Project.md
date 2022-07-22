@@ -1,0 +1,1 @@
+WeMeet is a social media platform for hosting and organizing in-person and virtual activities, gatherings, and events for people and communities of similar interests, hobbies, and professions
