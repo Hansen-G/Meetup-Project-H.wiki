@@ -1,4 +1,5 @@
 # Features List
 
-> Group Full CRUD, 
+> Group Full CRUD
+
 > Membership application and update
