@@ -1,4 +1,4 @@
-Welcome to the Meetup-Project-H wiki!
+Welcome to the [WeMeet](https://meetup-hg.herokuapp.com/) wiki!
 
 1. [Project](https://github.com/Hansen-G/Meetup-Project-H/wiki/Project)
 
