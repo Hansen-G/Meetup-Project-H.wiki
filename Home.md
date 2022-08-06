@@ -51,7 +51,7 @@ Hosting:
 
 ![image](https://res.cloudinary.com/hansenguo/image/upload/v1659765866/WeMeet/dataBaseSchema_i267nt.png)
 
-## 4. [Pseudocode of your Redux State Shape](https://github.com/Hansen-G/Meetup-Project-H/wiki/Redux-State-Shape)
+## 4. [Pseudocode of the Redux State Shape](https://github.com/Hansen-G/Meetup-Project-H/wiki/Redux-State-Shape)
 
 ## 5. [API Doc](https://github.com/Hansen-G/Meetup-Project-H/wiki/API-Doc)
 
