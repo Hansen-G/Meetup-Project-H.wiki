@@ -43,7 +43,7 @@ correct role(s) or permission(s).
     }
     ```
 
-## Get the Current User √
+## Get the Current User
 
 Returns the information about the current user that is logged in.
 
@@ -68,7 +68,7 @@ Returns the information about the current user that is logged in.
     }
     ```
 
-## Log In a User √
+## Log In a User 
 
 Logs in a current user with valid credentials and returns the current user's
 information.
@@ -134,7 +134,7 @@ information.
     }
     ```
 
-## Sign Up a User √
+## Sign Up a User 
 
 Creates a new user, logs them in as the current user, and returns the current
 user's information.
@@ -207,7 +207,7 @@ user's information.
     }
     ```
 
-## Get all Groups √
+## Get all Groups
 
 Returns all the groups.
 
@@ -244,7 +244,7 @@ Returns all the groups.
     }
     ```
 
-## Get all Groups joined or organized by the Current User √
+## Get all Groups joined or organized by the Current User 
 
 Returns all the groups.
 
@@ -281,7 +281,7 @@ Returns all the groups.
     }
     ```
 
-## Get details of a Group from an id √
+## Get details of a Group from an id 
 
 Returns the details of a group specified by its id.
 
@@ -334,7 +334,7 @@ Returns the details of a group specified by its id.
     }
     ```
 
-## Create a Group √
+## Create a Group 
 
 Creates and returns a new group.
 
