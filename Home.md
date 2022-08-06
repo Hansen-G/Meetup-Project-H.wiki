@@ -53,7 +53,7 @@ Hosting:
 
 ## 4. [Pseudocode of your Redux State Shape](https://github.com/Hansen-G/Meetup-Project-H/wiki/Redux-State-Shape)
 
-## 5. API Doc
+## 5. [API Doc](https://github.com/Hansen-G/Meetup-Project-H/wiki/API-Doc)
 
 ## 6. Run Locally
 
